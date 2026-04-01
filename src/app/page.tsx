@@ -33,12 +33,12 @@ export default function Home() {
           </div>
           <div className="flex items-center gap-4">
             <Link
-              href={`${brand.appUrl}/login`}
+              href={`${brand.appUrl}/signin`}
               className="text-muted-foreground hover:text-foreground transition-colors"
             >
               Log in
             </Link>
-            <Link href={`${brand.appUrl}/signup`} className={cn(buttonVariants())}>
+            <Link href={`${brand.appUrl}/signin`} className={cn(buttonVariants())}>
               Get Started
             </Link>
           </div>
@@ -59,7 +59,7 @@ export default function Home() {
             {brand.description}
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
-            <Link href={`${brand.appUrl}/signup`} className={cn(buttonVariants({ size: "lg" }), "gap-2")}>
+            <Link href={`${brand.appUrl}/signin`} className={cn(buttonVariants({ size: "lg" }), "gap-2")}>
               Start Free <ArrowRight className="w-4 h-4" />
             </Link>
             <Link href="#channels" className={cn(buttonVariants({ size: "lg", variant: "outline" }))}>
@@ -181,7 +181,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <Link href={`${brand.appUrl}/signup`} className={cn(buttonVariants({ size: "lg" }), "w-full")}>
+            <Link href={`${brand.appUrl}/signin`} className={cn(buttonVariants({ size: "lg" }), "w-full")}>
               Get Started Free
             </Link>
           </div>
@@ -198,7 +198,7 @@ export default function Home() {
             Connect your first channel in under 5 minutes. AI does the rest.
           </p>
           <Link
-            href={`${brand.appUrl}/signup`}
+            href={`${brand.appUrl}/signin`}
             className={cn(
               buttonVariants({ size: "lg", variant: "secondary" }),
               "bg-white text-primary hover:bg-white/90 gap-2"
