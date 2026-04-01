@@ -2,6 +2,8 @@ export const brand = {
   name: "Replica",
   tagline: "All your conversations. One inbox.",
   description: "Connect your website, phone, and email. Let AI handle the routine. You handle what matters.",
+  // App dashboard URL (locust2 whitelabel)
+  appUrl: "https://app.replica.chat",
   // Locust API backend
   apiUrl: process.env.NEXT_PUBLIC_API_URL || "https://bot.messagesimproved.com",
   settingsApiUrl: process.env.NEXT_PUBLIC_SETTINGS_API_URL || "https://botsettings.messagesimproved.com",
